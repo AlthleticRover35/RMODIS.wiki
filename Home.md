@@ -1,0 +1,2 @@
+Welcome to the RMODIS wiki!
+The millions just like you hidden in the hearts of your loved ones and other everdaythings that could be forgotten but understood by a chance that you unlocked your potential and push the limits to the greatest potential and i cant breathe.its the change that adds up
